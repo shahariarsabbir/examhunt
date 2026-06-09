@@ -1,0 +1,14 @@
+@media (max-width: 640px) {
+	/* Mobile */
+	.hd {
+		font-size: 15px;
+	}
+}
+
+@media (min-width: 641px) and (max-width: 1024px) {
+	/* Tablet */
+}
+
+@media (min-width: 1025px) {
+	/* Desktop */
+}

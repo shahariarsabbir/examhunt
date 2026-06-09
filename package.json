@@ -1,0 +1,33 @@
+{
+	"name": "examhunt",
+	"version": "0.0.0",
+	"private": true,
+	"type": "module",
+	"homepage": "https://examhunt.github.io/myRepo_1",
+	"scripts": {
+		"dev": "vite",
+		"build": "vite build",
+		"preview": "vite preview",
+		"predeploy": "npm run build",
+		"deploy": "gh-pages -d dist"
+	},
+	"devDependencies": {
+		"@vitejs/plugin-react": "^6.0.2",
+		"gh-pages": "^6.3.0",
+		"sass": "^1.99.0",
+		"sass-embedded": "^1.99.0",
+		"vite": "^8.0.10"
+	},
+	"dependencies": {
+		"animate.css": "^4.1.1",
+		"aos": "^2.3.4",
+		"axios": "^1.16.1",
+		"bootstrap": "^5.3.8",
+		"bulma": "^1.0.4",
+		"jwt-decode": "^4.0.0",
+		"react": "^19.2.6",
+		"react-dom": "^19.2.6",
+		"react-router-dom": "^6.30.3",
+		"tachyons": "^4.12.0"
+	}
+}
